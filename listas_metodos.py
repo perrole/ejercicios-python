@@ -35,7 +35,7 @@ mayores = []
 for numero in numeros:
     if numero % 2 == 0:
         pares.append(numero)
-    if numero >= 10:
+    if numero > 10:
         mayores.append(numero)
 
 print(pares) 
