@@ -4,12 +4,12 @@ print(len(n))
 print()
 
 
-x, y = n
+x, y = n    #desempaquetado
 print(x)
 print(y)
 print()
 
-persona = ("Juan", 25, "Argentina")
+persona = ("Juan", 25, "Argentina") # algunas funciones con "f-strings"
 
 nombre, edad, pais = persona
 
