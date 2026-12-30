@@ -10,7 +10,7 @@ Repositorio donde guardo mis ejercicios mientras aprendo Python.
 - listas.py — creación de listas, `append`, `len`, recorrido con `for`.
 - listas_metodos.py — métodos de listas: `insert`, `remove`, `pop`, filtros a una lista nueva, slicing y `sort`.
 - tuplas.py — tuplas inmutables, indexado y desempaquetado.
-- `diccionarios.py` — diccionarios: claves, `get`, `in`, `.items()` y listas de diccionarios.
+- `diccionario.py` — diccionarios: claves, `get`, `in`, `.items()` y listas de diccionarios.
 
 ## Temas aprendidos
 - Variables, `input`, `print` y f-strings.
@@ -20,5 +20,5 @@ Repositorio donde guardo mis ejercicios mientras aprendo Python.
 - Tuplas y desempaquetado.
 - Git y GitHub: commits y push.
 - Diccionarios: acceso por clave, agregar/modificar, `get`, `in`, `.items()`, `del` y listas de diccionarios
- 
+
 ## Autor: Perrole

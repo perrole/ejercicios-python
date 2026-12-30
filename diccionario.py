@@ -17,7 +17,7 @@ print()
 
 libros = [
     {"título": "El principito","año": 1943},
-    {"título": "El hobbit","año": 1937},
+    {"título": "El hobit","año": 1977},
     {"título": "El señor de los anillos","año": 1954}
 ]   
 
